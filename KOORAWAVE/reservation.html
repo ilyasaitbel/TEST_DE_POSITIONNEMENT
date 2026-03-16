@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="messagesuccess"></p>
+    <form id="reservation" action="index.html">
+        <label for="nom">Nom complet:</label>
+<input type="text" name="username" id="nom">
+<span id="nomError" class="error"></span>
+
+<label for="email">Email:</label>
+<input type="email" name="email" id="email">
+<span id="emailError" class="error"></span>
+
+<label for="tel">Telephone:</label>
+<input type="tel" name="tel" id="tel">
+<span id="telError" class="error"></span>
+
+<label for="match">Match :</label>
+<select name="match" id="match">
+    <option value="Raja">FC KOORAWAVE vs Raja Club — 15/03/2025</option>
+    <option value="Wydad">FC KOORAWAVE vs Wydad AC — 22/03/2025</option>
+    <option value="AS FAR">FC KOORAWAVE vs AS FAR — 05/04/2025</option>
+</select>
+<span id="matchError" class="error"></span>
+
+<fieldset>
+    <legend>Catégorie de place</legend>
+    <input type="radio" id="Tribune" class="place" name="place">
+    <label for="Tribune">Tribune</label>
+    <input type="radio" id="Virage" class="place" name="place">
+    <label for="Virage">Virage</label>
+    <input type="radio" id="Pelouse" class="place" name="place">
+    <label for="Pelouse">Pelouse</label>
+</fieldset>
+<span id="placeError" class="error"></span>
+
+<label for="number">number :</label>
+<input type="number" id="tickets" name="number" min="1" max="10">
+<span id="numberError" class="error"></span>
+
+<input type="checkbox" id="conditions">
+<label for="conditions">J'accepte les conditions générales</label>
+<span id="conditionsError" class="error"></span>
+        <button type="submit">Réserver mon ticket</button>
+    </form>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
